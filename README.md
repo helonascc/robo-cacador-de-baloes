@@ -1,6 +1,6 @@
 # Robô Caçador de Balões (ESP32-CAM)
 
-Projeto da disciplina de **Sistemas Embarcados** (1º período, Engenharia da Computação, POLI/UPE). Um robô com câmera que reconhece a cor de um balão, vai até ele e o estoura. Também pode ser dirigido manualmente por uma página web servida pelo próprio robô.
+Projeto da disciplina de **Introdução à Programação** (1º período, Engenharia da Computação, POLI/UPE). Um robô com câmera que reconhece a cor de um balão, vai até ele e o estoura. Também pode ser dirigido manualmente por uma página web servida pelo próprio robô.
 
 Resultado: **melhor desempenho entre os grupos, nota 10**.
 
